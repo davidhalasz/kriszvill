@@ -2,9 +2,9 @@
     <div class="container mx-auto max-w-5xl">
         <h2 id="hibajavitas-munkadija" class="ralewayBold text-2xl md:text-3xl mb-4">Hibajavítás munkadíja</h2>
         <div class="space-y-3 text-base md:text-xl leading-relaxed font-medium">
-            <p>kiszállási díj + 1 óra munkadíj fix <strong class="font-sans font-bold whitespace-nowrap">25.000 Ft</strong> + felmerülő anyagköltség</p>
-            <p>minden további megkezdett óra <strong class="font-sans font-bold whitespace-nowrap">15.000 Ft/óra</strong></p>
+            <p>A kiszállás és az első munkaóra együtt fix <strong class="font-sans font-bold whitespace-nowrap">35 000 Ft</strong>, hétvégén és este is.</p>
+            <p>Minden további megkezdett munkaóra <strong class="font-sans font-bold whitespace-nowrap">15 000 Ft</strong>.</p>
         </div>
-        <p class="mt-3 text-sm leading-relaxed">Hétköznap 20 órától reggel 7 óráig, illetve hétvégén +30% felár érvényes.</p>
+        <p class="mt-3 text-sm leading-relaxed">Az esetleges anyagköltség a munkadíjon felül fizetendő.</p>
     </div>
 </section>
