@@ -1,0 +1,334 @@
+.contact-section {
+    background: #171918;
+    border-top: 1px solid rgb(255 255 255 / 8%);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(40px, 7vw, 104px);
+}
+
+.contact-intro {
+    padding-top: 16px;
+}
+
+.contact-heading {
+    margin: 18px 0 26px;
+    font-size: clamp(30px, 3.65vw, 48px);
+}
+
+.contact-description {
+    max-width: 460px;
+    color: #c2c7c5;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.contact-details {
+    display: grid;
+    gap: 26px;
+    margin: 40px 0 30px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.contact-detail h3 {
+    margin: 0 0 5px;
+    color: #aeb4b1;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.contact-detail a {
+    color: #f4f4ef;
+    font-size: clamp(18px, 2vw, 23px);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.contact-detail a:hover,
+.contact-detail a:focus-visible {
+    color: #4da7f7;
+}
+
+.contact-phone {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.contact-icon {
+    display: grid;
+    flex: 0 0 54px;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    color: #4da7f7;
+    background: rgb(77 167 247 / 8%);
+    border: 1px solid rgb(77 167 247 / 15%);
+    border-radius: 14px;
+}
+
+.contact-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.contact-privacy-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    color: #4da7f7;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.contact-privacy-link svg,
+.contact-submit svg {
+    width: 20px;
+    height: 20px;
+    transition: transform 180ms ease;
+}
+
+.contact-privacy-link:hover svg,
+.contact-submit:hover svg {
+    transform: translateX(3px);
+}
+
+.contact-form-panel {
+    padding: clamp(24px, 3.4vw, 44px);
+    background: #232624;
+    border: 1px solid rgb(255 255 255 / 10%);
+    border-radius: 20px;
+    box-shadow: 0 24px 64px rgb(0 0 0 / 12%);
+}
+
+.contact-form {
+    display: grid;
+    gap: 18px;
+}
+
+.contact-field input,
+.contact-field textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 16px 18px;
+    color: #f4f4ef;
+    background: #1b1e1c;
+    border: 1px solid #4b514d;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1.5;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: #bdc4bf;
+    opacity: 1;
+}
+
+.contact-field textarea {
+    min-height: 146px;
+    resize: vertical;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+    border-color: #4da7f7;
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(77 167 247 / 18%);
+}
+
+.contact-field [aria-invalid="true"] {
+    border-color: #fca5a5;
+}
+
+.contact-upload-control {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 8px 13px;
+    color: #f4f4ef;
+    border: 1px solid #59605a;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 180ms ease, background 180ms ease;
+}
+
+.contact-upload-control:hover {
+    border-color: #4da7f7;
+    background: rgb(77 167 247 / 8%);
+}
+
+.contact-upload-control:focus-within {
+    outline: 2px solid #4da7f7;
+    outline-offset: 3px;
+}
+
+.contact-upload-control svg {
+    width: 19px;
+    height: 19px;
+    color: #4da7f7;
+}
+
+.contact-upload-control input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.contact-selected-files {
+    margin: 10px 0 0;
+    color: #f4f4ef;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-file-help {
+    margin: 12px 0 0;
+    color: #aeb7b0;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.contact-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.contact-consent input {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    accent-color: #4da7f7;
+}
+
+.contact-consent label {
+    color: #cbd0cc;
+    font-size: 13px;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+.contact-required {
+    margin-left: 3px;
+    color: #fca5a5;
+}
+
+.contact-submit {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 3px;
+    padding-right: 22px;
+    padding-left: 22px;
+    cursor: pointer;
+}
+
+.contact-submit:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.contact-error {
+    display: block;
+    margin-bottom: 7px;
+    color: #fca5a5;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.contact-success {
+    padding: 15px;
+    color: #052e16;
+    background: #a7f3d0;
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+@media (max-width: 1023px) {
+    .contact-grid {
+        gap: 40px;
+    }
+
+    .contact-heading {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 767px) {
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 34px;
+    }
+
+    .contact-intro {
+        padding-top: 0;
+    }
+
+    .contact-heading {
+        margin-bottom: 22px;
+        font-size: clamp(29px, 6.3vw, 40px);
+    }
+
+    .contact-description {
+        max-width: none;
+        font-size: 15px;
+    }
+
+    .contact-details {
+        gap: 22px;
+        margin-top: 30px;
+    }
+
+    .contact-form-panel {
+        padding: 23px;
+        border-radius: 16px;
+    }
+
+    .contact-field input,
+    .contact-field textarea {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 479px) {
+    .contact-form-panel {
+        padding: 20px 17px;
+    }
+
+    .contact-detail {
+        gap: 14px;
+    }
+
+    .contact-icon {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-section * {
+        transition: none;
+    }
+}

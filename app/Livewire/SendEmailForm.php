@@ -14,22 +14,21 @@ class SendEmailForm extends Component
 {
     use WithFileUploads;
 
-    public $name = '';
-    public $email = '';
-    public $phone = '';
-    public $message = '';
-    public $adatkezeles;
+    public $name;
+    public $email;
+    public $phone;
+    public $message;
+    public $isCheckedAdatkezeles = false;
     public $attachments = [];
-
-
-    public function resetForm()
-    {
-        $this->dispatch('reset-form', name: $this->name, email: $this->email, phone: $this->phone, message: $this->message, attachments: $this->attachments);
-    }
 
     public function render()
     {
         return view('livewire.send-email-form');
+    }
+    
+    public function toggleCheckbox()
+    {
+        $this->isCheckedAdatkezeles = !$this->isCheckedAdatkezeles;
     }
 
     public function submit()
@@ -39,7 +38,7 @@ class SendEmailForm extends Component
             'email.required' => 'Email megadása kötelező!',
             'phone.required' => 'Telefonszám megadása kötelező!',
             'message.required' => 'Üzenet megadása kötelező!',
-            'adatkezeles.accepted' => 'Az adatkezelési nyilatkozat elfogadása kötelező!',
+            'isCheckedAdatkezeles.accepted' => 'Az adatkezelési nyilatkozat elfogadása kötelező!',
         ];
 
         $validatedData = Validator::make([
@@ -48,14 +47,14 @@ class SendEmailForm extends Component
             'phone' => $this->phone,
             'message' => $this->message,
             'attachments' => $this->attachments,
-            'adatkezeles' => $this->adatkezeles,
+            'isCheckedAdatkezeles' => $this->isCheckedAdatkezeles,
         ], [
             'name' => 'required|string|max:255',
             'email' => 'required|string|max:255|email',
             'phone' => 'required|string|max:255',
             'message' => 'required|string',
-            'attachments.*' => 'file|mimes:pdf,jpg,jpeg,png|max:2048',
-            'adatkezeles' => 'accepted',
+            'attachments.*' => 'file|mimes:pdf,jpg,jpeg,png|max:25600',
+            'isCheckedAdatkezeles' => 'accepted',
         ], $errorMessages)->validate();
         
         
@@ -72,9 +71,10 @@ class SendEmailForm extends Component
         }
         
         Mail::to('info@krisz-vill.hu')->send($email);
-        session()->flash('success', 'Üzenet sikeresen elküldve!');
+        //session()->flash('success', 'Üzenet sikeresen elküldve!');
         $this->reset();
-        $this->resetForm();
+        $this->resetValidation();
+        return redirect()->to('/sikeres-uzenetkuldes');
     }
 }
 

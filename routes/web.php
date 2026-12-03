@@ -1,7 +1,6 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\Controller;
 
 /*
 |--------------------------------------------------------------------------
@@ -18,9 +17,18 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/szolgaltatasok', function () {
+    return view('szolgaltatasok');
+});
+
 Route::get('/adatkezelesi-nyilatkozat', function () {
     return view('adatkezelesi-nyilatkozat');
 });
 
+Route::get('/sikeres-uzenetkuldes', function () {
+    return view('sikeres-uzenetkuldes');
+});
 
-Route::post('send-email', [Controller::class, 'sendEmail']);
+Route::view('/dashboard', 'dashboard')
+    ->middleware(['auth:sanctum', config('jetstream.auth_session'), 'verified'])
+    ->name('dashboard');

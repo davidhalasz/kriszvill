@@ -1,4 +1,4 @@
-<section class="relative z-10 overflow-hidden py-20 lg:py-[120px]" id="ajanlatkeres">
+<section class="relative z-10 overflow-hidden bg-[#191918] py-20 px-8 lg:py-[120px]" id="ajanlatkeres">
     <div class="container mx-auto">
         <div class="-mx-4 flex flex-wrap lg:justify-between">
             <div class="w-full px-4 lg:w-1/2 xl:w-6/12">
@@ -11,7 +11,7 @@
                         AJÁNLATKÉRÉS
                     </h2>
                     <p class="mb-9 text-base leading-relaxed text-body-color text-gray-100">
-                        Villanyszerelés, korszerűsítés, gyorsszervíz a hét minden napján.</br></br>
+                        Villanyszerelés, korszerűsítés, gyorsszervíz a hét minden napján.<br><br>
                         Keressen fel az alábbi elérhetőségek egyikén, vagy töltse ki az ajánlatkérő űrlapot és
                         hamarosan felveszem Önnel
                         a kapcsolatot.
@@ -20,7 +20,7 @@
 
                     <div class="mb-8 flex items-center w-full max-w-[370px]">
                         <div
-                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded bg-gray-100 bg-opacity-5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
+                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded-sm bg-gray-100/5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
                             <svg width="24" height="26" viewBox="0 0 24 26" class="fill-current">
                                 <path
                                     d="M22.6149 15.1386C22.5307 14.1704 21.7308 13.4968 20.7626 13.4968H2.82869C1.86042 13.4968 1.10265 14.2125 0.97636 15.1386L0.092295 23.9793C0.0501967 24.4845 0.21859 25.0317 0.555377 25.4106C0.892163 25.7895 1.39734 26 1.94462 26H21.6887C22.1939 26 22.6991 25.7895 23.078 25.4106C23.4148 25.0317 23.5832 24.5266 23.5411 23.9793L22.6149 15.1386ZM21.9413 24.4424C21.8992 24.4845 21.815 24.5687 21.6466 24.5687H1.94462C1.81833 24.5687 1.69203 24.4845 1.64993 24.4424C1.60783 24.4003 1.52364 24.3161 1.56574 24.1477L2.4498 15.2649C2.4498 15.0544 2.61819 14.9281 2.82869 14.9281H20.8047C21.0152 14.9281 21.1415 15.0544 21.1835 15.2649L22.0676 24.1477C22.0255 24.274 21.9834 24.4003 21.9413 24.4424Z">
@@ -34,14 +34,14 @@
                             </svg>
                         </div>
                         <div class="w-full">
-                            <h4 class="mb-1 text-xl font-bold text-[#4DA7F7]">Telefonszám</h4>
+                            <h3 class="mb-1 text-xl font-bold text-[#4DA7F7]">Telefonszám</h3>
                             <a class="font-sans font-normal text-gray-100" href="tel:+36702210396">+36 70 221 0396</a>
                         </div>
                     </div>
 
                     <div class="mb-8 flex items-center w-full max-w-[370px]">
                         <div
-                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded bg-gray-100 bg-opacity-5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
+                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded-sm bg-gray-100/5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
                             <svg width="28" height="19" viewBox="0 0 28 19" class="fill-current">
                                 <path
                                     d="M25.3636 0H2.63636C1.18182 0 0 1.16785 0 2.6052V16.3948C0 17.8322 1.18182 19 2.63636 19H25.3636C26.8182 19 28 17.8322 28 16.3948V2.6052C28 1.16785 26.8182 0 25.3636 0ZM25.3636 1.5721C25.5909 1.5721 25.7727 1.61702 25.9545 1.75177L14.6364 8.53428C14.2273 8.75886 13.7727 8.75886 13.3636 8.53428L2.04545 1.75177C2.22727 1.66194 2.40909 1.5721 2.63636 1.5721H25.3636ZM25.3636 17.383H2.63636C2.09091 17.383 1.59091 16.9338 1.59091 16.3499V3.32388L12.5 9.8818C12.9545 10.1513 13.4545 10.2861 13.9545 10.2861C14.4545 10.2861 14.9545 10.1513 15.4091 9.8818L26.3182 3.32388V16.3499C26.4091 16.9338 25.9091 17.383 25.3636 17.383Z">
@@ -49,16 +49,16 @@
                             </svg>
                         </div>
                         <div class="w-full">
-                            <h4 class="mb-1 text-xl font-bold text-[#4DA7F7]">
+                            <h3 class="mb-1 text-xl font-bold text-[#4DA7F7]">
                                 Email cím
-                            </h4>
+                            </h3>
                             <a class="text-base text-gray-100" href="mailto:info@krisz-vill.hu">info@krisz-vill.hu</a>
                         </div>
                     </div>
 
                     <div class="mb-8 flex items-center w-full max-w-[370px]">
                         <div
-                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded bg-gray-100 bg-opacity-5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
+                            class="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded-sm bg-gray-100/5 text-[#4DA7F7] sm:h-[70px] sm:max-w-[70px]">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                                 stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
                                 <path stroke-linecap="round" stroke-linejoin="round"
@@ -73,68 +73,84 @@
                 </div>
             </div>
             <div class="w-full px-4 lg:w-1/2 xl:w-5/12">
-                <div class="relative rounded-lg bg-[#4B4D4F] p-8 shadow-2xl sm:p-12">
-                    <form enctype="multipart/form-data" wire:key="foo">
+                <div class="relative rounded-lg bg-[#4B4D4F] p-4 md:p-8 shadow-2xl sm:p-12">
+                    <form method="post" enctype="multipart/form-data" wire:key="foo" wire:submit="submit" novalidate
+                        x-data="{ uploading: false, uploadFailed: false }"
+                        x-on:livewire-upload-start="uploading = true; uploadFailed = false"
+                        x-on:livewire-upload-finish="uploading = false"
+                        x-on:livewire-upload-cancel="uploading = false"
+                        x-on:livewire-upload-error="uploading = false; uploadFailed = true"
+                        x-on:submit.capture="if (uploading || uploadFailed) { $event.preventDefault(); $event.stopImmediatePropagation() }">
                         <div class="mb-6">
                             @error('name')
-                                <span class="text-red-500 font-bold">{{ $message }}</span>
+                                <span class="font-bold" style="color: #ffc9c9" role="alert">{{ $message }}</span>
                             @enderror
-                            <input type="text" placeholder="Név*" wire:model="name" id="name"
-                                class="w-full rounded border border-[#f0f0f0] py-3 px-[14px] text-base text-body-color outline-none focus:border-gray-100 focus-visible:shadow-none">
+                            <input type="text" placeholder="Név*" wire:model="name" id="name" aria-label="Név" aria-required="true"
+                                class="w-full rounded-sm border border-[#f0f0f0] py-3 px-[14px] text-base text-white bg-[#232323] focus:border-gray-100 focus-visible:shadow-none">
                         </div>
                         <div class="mb-6">
                             @error('email')
-                                <span class="text-red-500 font-bold">{{ $message }}</span>
+                                <span class="font-bold" style="color: #ffc9c9" role="alert">{{ $message }}</span>
                             @enderror
-                            <input type="email" placeholder="Email*" wire:model="email" id="email"
-                                class="w-full rounded border border-[#f0f0f0] py-3 px-[14px] text-base text-body-color outline-none focus:border-gray-100 focus-visible:shadow-none">
+                            <input type="email" placeholder="Email*" wire:model="email" id="email" aria-label="E-mail-cím" aria-required="true"
+                                class="w-full rounded-sm border border-[#f0f0f0] py-3 px-[14px] text-base text-white bg-[#232323] focus:border-gray-100 focus-visible:shadow-none">
                         </div>
                         <div class="mb-6">
                             @error('phone')
-                                <span class="text-red-500 font-bold">{{ $message }}</span>
+                                <span class="font-bold" style="color: #ffc9c9" role="alert">{{ $message }}</span>
                             @enderror
-                            <input type="text" placeholder="Telefonszám*" wire:model="phone" id="phone"
-                                class="w-full rounded border border-[#f0f0f0] py-3 px-[14px] text-base text-body-color outline-none focus:border-gray-100 focus-visible:shadow-none">
+                            <input type="text" placeholder="Telefonszám*" wire:model="phone" id="phone" aria-label="Telefonszám" aria-required="true"
+                                class="w-full rounded-sm border border-[#f0f0f0] py-3 px-[14px] text-base text-white bg-[#232323] focus:border-gray-100 focus-visible:shadow-none">
                         </div>
                         <div class="mb-6">
                             @error('message')
-                                <span class="text-red-500 font-bold">{{ $message }}</span>
+                                <span class="font-bold" style="color: #ffc9c9" role="alert">{{ $message }}</span>
                             @enderror
-                            <textarea rows="5" placeholder="Üzenet*" wire:model="message" id="message"
-                                class="w-full resize-none rounded border border-[#f0f0f0] py-3 px-[14px] text-base text-body-color outline-none focus:border-gray-100 focus-visible:shadow-none"></textarea>
+                            <textarea rows="5" placeholder="Üzenet*" wire:model="message" id="message" aria-label="Üzenet" aria-required="true"
+                                class="w-full resize-none rounded-sm border border-[#f0f0f0] py-3 px-[14px] text-base text-white bg-[#232323] focus:border-gray-100 focus-visible:shadow-none"></textarea>
                         </div>
                         <div class="mb-6">
-                            <input wire:model="attachments" multiple accept="image/*,.pdf" id="attachments"
-                                class="custom-file-input w-full bg-gray-100 text-gray-900 p-2 rounded-sm focus:outline-none focus:shadow-outline"
+                            @php($invalidAttachment = !empty($attachments) && ($errors->has('attachments') || $errors->has('attachments.*')))
+                            <input x-ref="files" :disabled="uploading" wire:model="attachments" multiple accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" id="attachments" aria-label="Csatolmányok kiválasztása" aria-describedby="attachments-help attachments-status"
+                                :aria-invalid="uploadFailed || {{ $invalidAttachment ? 'true' : 'false' }}"
+                                class="custom-file-input w-full bg-gray-100 text-gray-900 p-2 rounded-xs focus:shadow-outline"
                                 type="file" />
-                            <p class="text-gray-200 mt-1 text-sm">Adott munka jellegéről, pl. konyha, alaprajz,
+                            <p id="attachments-help" class="text-gray-200 mt-1 text-sm">Adott munka jellegéről, pl. konyha, alaprajz,
                                 villamossági terv,
                                 stb. Elfogadott formátumok: jpg, jpeg, png, pdf
                             </p>
+                            <div id="attachments-status">
+                                <p x-cloak x-show="uploading" role="status" class="text-gray-200">Csatolmányok feltöltése…</p>
+                                <template x-if="uploadFailed"><p role="alert" class="font-bold" style="color: #ffc9c9">A feltöltés sikertelen. Válassz kisebb fájlt, vagy töröld a csatolmányokat a folytatáshoz.</p></template>
+                                @if ($invalidAttachment)
+                                    <p role="alert" class="font-bold" style="color: #ffc9c9">A csatolmányt nem sikerült elfogadni. Töröld a csatolmányokat, majd válassz JPG-, PNG- vagy PDF-fájlt.</p>
+                                @endif
+                            </div>
+                            <button type="button" x-cloak x-show="!uploading && (uploadFailed || $wire.attachments.length > 0)"
+                                x-on:click="$refs.files.value = ''; $wire.$set('attachments', []); uploadFailed = false"
+                                class="mt-1 text-white underline">Csatolmányok törlése</button>
                         </div>
                         <div class="mb-6">
-                            @error('adatkezeles')
-                                <span class="text-red-500 font-bold">{{ $message }}</span>
+                            @error('isCheckedAdatkezeles')
+                                <span class="font-bold" style="color: #ffc9c9" role="alert">{{ $message }}</span>
                             @enderror
                             <div class="flex">
-                                <input type="checkbox" id="adatkezeles"
-                                    wire:click="$set('adatkezeles',{{ $adatkezeles ? 'false' : 'true' }})"
-                                    value="false" />
-                                <label for="adatkezeles" class="text-gray-200 ml-1"> Elfogadom az adatkezelési
-                                    nyilatkozatot<span class="text-xl font-bold text-red-500">*</span></label><br>
+                                <input type="checkbox" id="isCheckedAdatkezeles"
+                                    wire:model="isCheckedAdatkezeles"/>
+                                <label for="isCheckedAdatkezeles" class="text-gray-200 ml-1"> Elfogadom az adatkezelési
+                                    nyilatkozatot<span class="text-xl font-bold" style="color: #ffc9c9">*</span></label><br>
                             </div>
-
                         </div>
                         <div>
-                            <button type="button" wire:click="submit"
-                                class="bg-[#4DA7F7] w-full rounded  p-3 text-white transition hover:bg-opacity-90 font-bold">
+                            <button type="submit" :disabled="uploading || uploadFailed"
+                                class="bg-[#4DA7F7] w-full rounded-sm p-3 transition hover:bg-[#4DA7F7]/90 font-bold text-gray-900">
                                 Üzenet küldése
                             </button>
                         </div>
                         @if (session()->has('success'))
                             <div x-data="{ show: true }" x-init="setTimeout(() => show = false, 5000)" x-show="show">
                                 <div
-                                    class="mt-2 bg-emerald-300 text-gray-700 font-bold p-1 w-full text-center ralewayBold text-lg rounded-sm">
+                                    class="mt-2 bg-emerald-300 text-gray-700 font-bold p-1 w-full text-center ralewayBold text-lg rounded-xs">
                                     {{ session('success') }}
                                 </div>
                             </div>
@@ -150,274 +166,22 @@
                             </svg>
                         </span>
                         <span class="absolute right-10 top-[90px] z-[-1] origin-top-right -rotate-90">
-                            <div class="features_switchboard__F11Mv light-board">
-                                <div data-index="0" data-light="true" data-state="medium" style="transform: unset;">
-                                </div>
-                                <div data-index="1" data-light="true" data-state="medium"></div>
-                                <div data-index="2" data-light="true" data-state="medium"></div>
-                                <div data-index="3" data-light="true" data-state="high"></div>
-                                <div data-index="4" data-light="true" data-state="off"></div>
-                                <div data-index="5" data-light="true" data-state="off"></div>
-                                <div data-index="6" data-light="true" data-state="off"></div>
-                                <div data-index="7" data-light="true" data-state="off" style="transform: scale(1);">
-                                </div>
-                                <div data-index="8" data-light="true" data-state="off"></div>
-                                <div data-index="9" data-light="true" data-state="off"></div>
-                                <div data-index="10" data-light="true" data-state="off"></div>
-                                <div data-index="11" data-light="true" data-state="medium"></div>
-                                <div data-index="12" data-light="true" data-state="off"></div>
-                                <div data-index="13" data-light="true" data-state="off"></div>
-                                <div data-index="14" data-light="true" data-state="off"></div>
-                                <div data-index="15" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="16" data-light="true" data-state="high"></div>
-                                <div data-index="17" data-light="true" data-state="off"></div>
-                                <div data-index="18" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="19" data-light="true" data-state="off"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="20" data-light="true" data-state="off"></div>
-                                <div data-index="21" data-light="true" data-state="off"></div>
-                                <div data-index="22" data-light="true" data-state="high"></div>
-                                <div data-index="23" data-light="true" data-state="off"></div>
-                                <div data-index="24" data-light="true" data-state="medium"></div>
-                                <div data-index="25" data-light="true" data-state="off"></div>
-                                <div data-index="26" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="27" data-light="true" data-state="off"></div>
-                                <div data-index="28" data-light="true" data-state="off"></div>
-                                <div data-index="29" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="30" data-light="true" data-state="medium"></div>
-                                <div data-index="31" data-light="true" data-state="off"></div>
-                                <div data-index="32" data-light="true" data-state="medium"></div>
-                                <div data-index="33" data-light="true" data-state="off"></div>
-                                <div data-index="34" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="35" data-light="true" data-state="off"></div>
-                                <div data-index="36" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="37" data-light="true" data-state="off"></div>
-                                <div data-index="38" data-light="true" data-state="off"></div>
-                                <div data-index="39" data-light="true" data-state="off"></div>
-                                <div data-index="40" data-light="true" data-state="off"></div>
-                                <div data-index="41" data-light="true" data-state="medium"></div>
-                                <div data-index="42" data-light="true" data-state="off"></div>
-                                <div data-index="43" data-light="true" data-state="off"></div>
-                                <div data-index="44" data-light="true" data-state="off"></div>
-                                <div data-index="45" data-light="true" data-state="off"></div>
-                                <div data-index="46" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="47" data-light="true" data-state="off"></div>
-                                <div data-index="48" data-light="true" data-state="off"></div>
-                                <div data-index="49" data-light="true" data-state="off"></div>
-                                <div data-index="50" data-light="true" data-state="off"></div>
-                                <div data-index="51" data-light="true" data-state="off"></div>
-                                <div data-index="52" data-light="true" data-state="off"></div>
-                                <div data-index="53" data-light="true" data-state="off"></div>
-                                <div data-index="54" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="55" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="56" data-light="true" data-state="off"></div>
-                                <div data-index="57" data-light="true" data-state="off"></div>
-                                <div data-index="58" data-light="true" data-state="off"></div>
-                                <div data-index="59" data-light="true" data-state="off"></div>
-                                <div data-index="60" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="61" data-light="true" data-state="off"></div>
-                                <div data-index="62" data-light="true" data-state="off"></div>
-                                <div data-index="63" data-light="true" data-state="off"></div>
-                                <div data-index="64" data-light="true" data-state="off"></div>
-                                <div data-index="65" data-light="true" data-state="off"></div>
-                                <div data-index="66" data-light="true" data-state="off"></div>
-                                <div data-index="67" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="68" data-light="true" data-state="off"></div>
-                                <div data-index="69" data-light="true" data-state="off"></div>
-                                <div data-index="70" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="71" data-light="true" data-state="off"></div>
-                                <div data-index="72" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="73" data-light="true" data-state="off"></div>
-                                <div data-index="74" data-light="true" data-state="off"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="75" data-light="true" data-state="off"></div>
-                                <div data-index="76" data-light="true" data-state="off"></div>
-                                <div data-index="77" data-light="true" data-state="off"></div>
-                                <div data-index="78" data-light="true" data-state="off"></div>
-                                <div data-index="79" data-light="true" data-state="off"></div>
-                                <div data-index="80" data-light="true" data-state="off"></div>
-                                <div data-index="81" data-light="true" data-state="off"></div>
-                                <div data-index="82" data-light="true" data-state="off"></div>
-                                <div data-index="83" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="84" data-light="true" data-state="off"></div>
-                                <div data-index="85" data-light="true" data-state="off"></div>
-                                <div data-index="86" data-light="true" data-state="off"></div>
-                                <div data-index="87" data-light="true" data-state="off"></div>
-                                <div data-index="88" data-light="true" data-state="off"></div>
-                                <div data-index="89" data-light="true" data-state="off"></div>
-                            </div>
+                            <svg wire:ignore class="contact-lights" aria-hidden="true" focusable="false" width="341" height="81" viewBox="0 0 341 81" fill="none" stroke-width="1" stroke-linecap="round">
+    <path data-level="off" stroke="#999" d="M80.5 0.5h0M100.5 0.5h0M120.5 0.5h0M140.5 0.5h0M160.5 0.5h0M180.5 0.5h0M200.5 0.5h0M240.5 0.5h0M260.5 0.5h0M280.5 0.5h0M340.5 0.5h0M0.5 20.5h0M20.5 20.5h0M40.5 20.5h0M60.5 20.5h0M100.5 20.5h0M140.5 20.5h0M180.5 20.5h0M200.5 20.5h0M260.5 20.5h0M300.5 20.5h0M340.5 20.5h0M0.5 40.5h0M20.5 40.5h0M40.5 40.5h0M60.5 40.5h0M80.5 40.5h0M120.5 40.5h0M140.5 40.5h0M160.5 40.5h0M180.5 40.5h0M220.5 40.5h0M240.5 40.5h0M260.5 40.5h0M280.5 40.5h0M300.5 40.5h0M320.5 40.5h0M340.5 40.5h0M0.5 60.5h0M40.5 60.5h0M60.5 60.5h0M80.5 60.5h0M100.5 60.5h0M140.5 60.5h0M160.5 60.5h0M180.5 60.5h0M200.5 60.5h0M220.5 60.5h0M240.5 60.5h0M280.5 60.5h0M300.5 60.5h0M340.5 60.5h0M0.5 80.5h0M20.5 80.5h0M40.5 80.5h0M60.5 80.5h0M80.5 80.5h0M100.5 80.5h0M120.5 80.5h0M140.5 80.5h0M160.5 80.5h0M180.5 80.5h0M200.5 80.5h0M240.5 80.5h0M260.5 80.5h0M280.5 80.5h0M300.5 80.5h0M320.5 80.5h0M340.5 80.5h0"/>
+    <path data-level="medium" stroke="#4da7f7" d="M0.5 0.5h0M20.5 0.5h0M40.5 0.5h0M220.5 0.5h0M300.5 0.5h0M120.5 20.5h0M160.5 20.5h0M240.5 20.5h0M280.5 20.5h0M100.5 40.5h0M120.5 60.5h0M260.5 60.5h0M320.5 60.5h0M220.5 80.5h0"/>
+    <path data-level="high" stroke="#2c84d2" d="M60.5 0.5h0M320.5 0.5h0M80.5 20.5h0M220.5 20.5h0M320.5 20.5h0M200.5 40.5h0M20.5 60.5h0"/>
+</svg>
                         </span>
                         <span class="absolute -left-7 -bottom-7 z-[-1]">
-                            <div class="features_switchboard__F11Mv light-board ">
-                                <div data-index="0" data-light="true" data-state="medium" style="transform: unset;">
-                                </div>
-                                <div data-index="1" data-light="true" data-state="off"></div>
-                                <div data-index="2" data-light="true" data-state="off"></div>
-                                <div data-index="3" data-light="true" data-state="high"></div>
-                                <div data-index="4" data-light="true" data-state="off"></div>
-                                <div data-index="5" data-light="true" data-state="off"></div>
-                                <div data-index="6" data-light="true" data-state="off"></div>
-                                <div data-index="7" data-light="true" data-state="off" style="transform: scale(1);">
-                                </div>
-                                <div data-index="8" data-light="true" data-state="off"></div>
-                                <div data-index="9" data-light="true" data-state="off"></div>
-                                <div data-index="10" data-light="true" data-state="off"></div>
-                                <div data-index="11" data-light="true" data-state="off"></div>
-                                <div data-index="12" data-light="true" data-state="off"></div>
-                                <div data-index="13" data-light="true" data-state="off"></div>
-                                <div data-index="14" data-light="true" data-state="off"></div>
-                                <div data-index="15" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="16" data-light="true" data-state="off"></div>
-                                <div data-index="17" data-light="true" data-state="off"></div>
-                                <div data-index="18" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="19" data-light="true" data-state="off"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="20" data-light="true" data-state="off"></div>
-                                <div data-index="21" data-light="true" data-state="off"></div>
-                                <div data-index="22" data-light="true" data-state="off"></div>
-                                <div data-index="23" data-light="true" data-state="off"></div>
-                                <div data-index="24" data-light="true" data-state="off"></div>
-                                <div data-index="25" data-light="true" data-state="off"></div>
-                                <div data-index="26" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="27" data-light="true" data-state="off"></div>
-                                <div data-index="28" data-light="true" data-state="off"></div>
-                                <div data-index="29" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="30" data-light="true" data-state="off"></div>
-                                <div data-index="31" data-light="true" data-state="off"></div>
-                                <div data-index="32" data-light="true" data-state="off"></div>
-                                <div data-index="33" data-light="true" data-state="off"></div>
-                                <div data-index="34" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="35" data-light="true" data-state="off"></div>
-                                <div data-index="36" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="37" data-light="true" data-state="off"></div>
-                                <div data-index="38" data-light="true" data-state="off"></div>
-                                <div data-index="39" data-light="true" data-state="off"></div>
-                                <div data-index="40" data-light="true" data-state="off"></div>
-                                <div data-index="41" data-light="true" data-state="off"></div>
-                                <div data-index="42" data-light="true" data-state="off"></div>
-                                <div data-index="43" data-light="true" data-state="off"></div>
-                                <div data-index="44" data-light="true" data-state="off"></div>
-                                <div data-index="45" data-light="true" data-state="off"></div>
-                                <div data-index="46" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="47" data-light="true" data-state="off"></div>
-                                <div data-index="48" data-light="true" data-state="off"></div>
-                                <div data-index="49" data-light="true" data-state="off"></div>
-                                <div data-index="50" data-light="true" data-state="off"></div>
-                                <div data-index="51" data-light="true" data-state="off"></div>
-                                <div data-index="52" data-light="true" data-state="off"></div>
-                                <div data-index="53" data-light="true" data-state="off"></div>
-                                <div data-index="54" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="55" data-light="true" data-state="high"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="56" data-light="true" data-state="off"></div>
-                                <div data-index="57" data-light="true" data-state="off"></div>
-                                <div data-index="58" data-light="true" data-state="off"></div>
-                                <div data-index="59" data-light="true" data-state="off"></div>
-                                <div data-index="60" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="61" data-light="true" data-state="off"></div>
-                                <div data-index="62" data-light="true" data-state="off"></div>
-                                <div data-index="63" data-light="true" data-state="off"></div>
-                                <div data-index="64" data-light="true" data-state="off"></div>
-                                <div data-index="65" data-light="true" data-state="off"></div>
-                                <div data-index="66" data-light="true" data-state="off"></div>
-                                <div data-index="67" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="68" data-light="true" data-state="off"></div>
-                                <div data-index="69" data-light="true" data-state="off"></div>
-                                <div data-index="70" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="71" data-light="true" data-state="off"></div>
-                                <div data-index="72" data-light="true" data-state="off" style="transform: unset;">
-                                </div>
-                                <div data-index="73" data-light="true" data-state="off"></div>
-                                <div data-index="74" data-light="true" data-state="off"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="75" data-light="true" data-state="off"></div>
-                                <div data-index="76" data-light="true" data-state="off"></div>
-                                <div data-index="77" data-light="true" data-state="off"></div>
-                                <div data-index="78" data-light="true" data-state="off"></div>
-                                <div data-index="79" data-light="true" data-state="off"></div>
-                                <div data-index="80" data-light="true" data-state="off"></div>
-                                <div data-index="81" data-light="true" data-state="off"></div>
-                                <div data-index="82" data-light="true" data-state="off"></div>
-                                <div data-index="83" data-light="true" data-state="medium"
-                                    style="transform: scale(1);">
-                                </div>
-                                <div data-index="84" data-light="true" data-state="off"></div>
-                                <div data-index="85" data-light="true" data-state="off"></div>
-                                <div data-index="86" data-light="true" data-state="off"></div>
-                                <div data-index="87" data-light="true" data-state="off"></div>
-                                <div data-index="88" data-light="true" data-state="off"></div>
-                                <div data-index="89" data-light="true" data-state="off"></div>
-                            </div>
+                            <svg wire:ignore class="contact-lights" aria-hidden="true" focusable="false" width="341" height="81" viewBox="0 0 341 81" fill="none" stroke-width="1" stroke-linecap="round">
+    <path data-level="off" stroke="#999" d="M20.5 0.5h0M40.5 0.5h0M80.5 0.5h0M100.5 0.5h0M120.5 0.5h0M140.5 0.5h0M160.5 0.5h0M180.5 0.5h0M200.5 0.5h0M220.5 0.5h0M240.5 0.5h0M260.5 0.5h0M280.5 0.5h0M320.5 0.5h0M340.5 0.5h0M0.5 20.5h0M20.5 20.5h0M40.5 20.5h0M60.5 20.5h0M80.5 20.5h0M100.5 20.5h0M120.5 20.5h0M140.5 20.5h0M180.5 20.5h0M200.5 20.5h0M240.5 20.5h0M260.5 20.5h0M280.5 20.5h0M300.5 20.5h0M340.5 20.5h0M0.5 40.5h0M20.5 40.5h0M40.5 40.5h0M60.5 40.5h0M80.5 40.5h0M100.5 40.5h0M120.5 40.5h0M140.5 40.5h0M160.5 40.5h0M180.5 40.5h0M220.5 40.5h0M240.5 40.5h0M260.5 40.5h0M280.5 40.5h0M300.5 40.5h0M320.5 40.5h0M340.5 40.5h0M0.5 60.5h0M40.5 60.5h0M60.5 60.5h0M80.5 60.5h0M100.5 60.5h0M140.5 60.5h0M160.5 60.5h0M180.5 60.5h0M200.5 60.5h0M220.5 60.5h0M240.5 60.5h0M280.5 60.5h0M300.5 60.5h0M340.5 60.5h0M0.5 80.5h0M20.5 80.5h0M40.5 80.5h0M60.5 80.5h0M80.5 80.5h0M100.5 80.5h0M120.5 80.5h0M140.5 80.5h0M160.5 80.5h0M180.5 80.5h0M200.5 80.5h0M240.5 80.5h0M260.5 80.5h0M280.5 80.5h0M300.5 80.5h0M320.5 80.5h0M340.5 80.5h0"/>
+    <path data-level="medium" stroke="#4da7f7" d="M0.5 0.5h0M300.5 0.5h0M160.5 20.5h0M120.5 60.5h0M260.5 60.5h0M320.5 60.5h0M220.5 80.5h0"/>
+    <path data-level="high" stroke="#2c84d2" d="M60.5 0.5h0M220.5 20.5h0M320.5 20.5h0M200.5 40.5h0M20.5 60.5h0"/>
+</svg>
                         </span>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-
-    <script>
-        window.addEventListener('reset-form', event => {
-            var inputName = document.getElementById('name');
-            var inputPhone = document.getElementById('phone');
-            var inputEmail = document.getElementById('email');
-            var inputMessage = document.getElementById('message');
-            var inputAttachments = document.getElementById('attachments');
-            var inputAdatkezeles = document.getElementById('adatkezeles');
-
-            inputName.value = event.detail.name;
-            inputPhone.value = event.detail.phone;
-            inputEmail.value = event.detail.email;
-            inputMessage.value = event.detail.message;
-            inputAttachments.value = event.detail.attachments;
-            inputAdatkezeles.checked = false;
-        });
-    </script>
 </section>

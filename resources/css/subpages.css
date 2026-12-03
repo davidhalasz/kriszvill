@@ -1,0 +1,422 @@
+.page-services,
+.page-legal,
+.page-success {
+    background: #171918;
+    color: #f2f2ed;
+}
+
+.page-services-heading {
+    border-bottom: 1px solid rgb(255 255 255 / 12%);
+    background: radial-gradient(ellipse at 90% 20%, rgb(77 167 247 / 10%), transparent 60%);
+}
+
+.page-heading-inner {
+    display: flex;
+    min-height: 290px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-block: 64px;
+}
+
+.page-heading-inner h1 {
+    margin: 0;
+    font-size: clamp(1.75rem, 5vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -.045em;
+    line-height: 1.1;
+}
+
+.page-heading-symbol {
+    width: 104px;
+    flex: 0 0 104px;
+    color: #eab308;
+}
+
+.detail-services {
+    padding-bottom: 100px;
+}
+
+.detail-service {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+    align-items: start;
+    gap: clamp(40px, 7vw, 112px);
+    padding-block: 72px;
+    border-bottom: 1px solid rgb(255 255 255 / 12%);
+    scroll-margin-top: 125px;
+}
+
+.detail-service-heading {
+    position: sticky;
+    top: 138px;
+}
+
+.detail-service-marker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.detail-service-number::before {
+    content: attr(data-number);
+    color: #4da7f7;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .12em;
+}
+
+.detail-service-marker img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.detail-service-heading h2 {
+    max-width: 420px;
+    margin: 0;
+    font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -.035em;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+.detail-service-copy p {
+    margin: 0 0 20px;
+    color: #bfc3bf;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.detail-service-call {
+    margin-top: 8px;
+}
+
+.detail-service-call svg,
+.detail-contact svg,
+.page-success-panel > a svg {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+}
+
+.detail-contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-top: 64px;
+    padding: 40px;
+    border: 1px solid rgb(77 167 247 / 22%);
+    border-radius: 12px;
+    background: #1c2328;
+}
+
+.detail-contact p {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -.03em;
+}
+
+.page-legal .legal-document {
+    max-width: 940px;
+}
+
+.legal-heading {
+    padding-bottom: 48px;
+}
+
+.legal-heading-mark {
+    display: block;
+    width: 48px;
+    height: 4px;
+    margin-bottom: 32px;
+    background: #eab308;
+}
+
+.legal-heading h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: -.045em;
+    line-height: 1.15;
+    overflow-wrap: break-word;
+}
+
+.legal-content {
+    color: #c1c5c1;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.legal-content h2 {
+    margin: 48px 0 20px;
+    padding-top: 32px;
+    border-top: 1px solid rgb(255 255 255 / 14%);
+    color: #f2f2ed;
+    font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+    font-weight: 700;
+    letter-spacing: -.025em;
+    line-height: 1.4;
+}
+
+.legal-content h2:first-child {
+    margin-top: 0;
+}
+
+.legal-content h3 {
+    margin: 28px 0 16px;
+    color: #f2f2ed;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.legal-content p {
+    margin: 0 0 20px;
+}
+
+.legal-content a {
+    color: #4da7f7;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.legal-content ul {
+    margin: 20px 0 28px;
+}
+
+.legal-information {
+    padding: 24px 28px;
+    border-left: 2px solid #4da7f7;
+    border-radius: 0 8px 8px 0;
+    background: #232323;
+    list-style: none;
+}
+
+.legal-content li + li {
+    margin-top: 8px;
+}
+
+.legal-list {
+    padding-left: 24px;
+    list-style: disc;
+}
+
+.legal-list li::marker {
+    color: #4da7f7;
+}
+
+.page-success {
+    display: grid;
+    min-height: calc(100svh - 104px);
+    align-items: center;
+    background: radial-gradient(ellipse at 50% 30%, rgb(77 167 247 / 9%), transparent 65%), #171918;
+}
+
+.page-success-panel {
+    max-width: 720px;
+    margin-inline: auto;
+    padding: clamp(32px, 5vw, 64px);
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: 16px;
+    background: #202322;
+    text-align: center;
+}
+
+.page-success-icon {
+    display: grid;
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 32px;
+    place-items: center;
+    border: 1px solid rgb(234 179 8 / 35%);
+    border-radius: 50%;
+    background: rgb(234 179 8 / 8%);
+    color: #eab308;
+}
+
+.page-success-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.page-success-panel h1 {
+    margin: 0 0 20px;
+    font-size: clamp(1.75rem, 4vw, 2.65rem);
+    font-weight: 700;
+    letter-spacing: -.04em;
+    line-height: 1.15;
+    overflow-wrap: break-word;
+}
+
+.page-success-panel p {
+    margin: 0 0 32px;
+    color: #bfc3bf;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@media (max-width: 767px) {
+    .page-heading-inner {
+        min-height: 180px;
+        padding-block: 48px;
+    }
+
+    .page-heading-symbol {
+        display: none;
+    }
+
+    .detail-services {
+        padding-bottom: 64px;
+    }
+
+    .detail-service {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-block: 40px;
+        scroll-margin-top: 100px;
+    }
+
+    .detail-service-heading {
+        position: static;
+    }
+
+    .detail-service-marker {
+        margin-bottom: 20px;
+    }
+
+    .detail-service-copy p {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .detail-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        margin-top: 40px;
+        padding: 28px 24px;
+    }
+
+    .legal-heading {
+        padding-bottom: 32px;
+    }
+
+    .legal-content {
+        font-size: 15px;
+    }
+
+    .legal-information {
+        padding: 20px;
+        overflow-wrap: break-word;
+    }
+
+    .page-success-panel {
+        padding-inline: 24px;
+    }
+}
+
+.page-auth {
+    display: flex;
+    min-height: calc(100svh - 104px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 64px 24px 88px;
+    background: radial-gradient(ellipse at 50% 10%, rgb(77 167 247 / 10%), transparent 60%), #171918;
+}
+
+.page-auth-logo a {
+    display: block;
+    border-radius: 12px;
+}
+
+.page-auth-logo img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.page-auth-card {
+    width: min(100%, 480px);
+    padding: 36px;
+    border: 1px solid rgb(255 255 255 / 50%);
+    border-radius: 16px;
+    background: #f5f5f1;
+    color: #232323;
+    box-shadow: 0 20px 80px rgb(0 0 0 / 20%);
+    line-height: 1.6;
+}
+
+.page-auth-card input:not([type="checkbox"]):not([type="hidden"]) {
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1px solid #cdd1cd;
+    border-radius: 8px;
+    background: #fff;
+    color: #171918;
+    font-size: 16px;
+    box-shadow: none;
+}
+
+.page-auth-card input:not([type="checkbox"]):not([type="hidden"]):focus {
+    border-color: #4da7f7;
+    outline: 0;
+    box-shadow: 0 0 0 3px rgb(77 167 247 / 20%);
+}
+
+.page-auth-card input[type="checkbox"] {
+    accent-color: #4da7f7;
+}
+
+.page-auth-card button[type="submit"].inline-flex {
+    min-height: 46px;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: #eab308;
+    color: #171918;
+    font-size: 12px;
+    letter-spacing: .045em;
+    line-height: 1.5;
+}
+
+.page-auth-card button[type="submit"].inline-flex:hover {
+    background: #f3c532;
+}
+
+.page-auth-card a {
+    color: #303a41;
+    text-decoration-color: #4da7f7;
+    text-underline-offset: 3px;
+}
+
+.page-auth-card form > .flex.items-center.justify-end,
+.page-auth-card > .flex.items-center.justify-between {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.page-auth-card form > .flex.items-center.justify-end > * {
+    margin-left: 0;
+}
+
+@media (max-width: 479px) {
+    .page-auth {
+        gap: 24px;
+        padding: 40px 16px 64px;
+    }
+
+    .page-auth-card {
+        padding: 28px 24px;
+    }
+}

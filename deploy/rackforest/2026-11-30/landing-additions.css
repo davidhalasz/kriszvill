@@ -1,0 +1,4 @@
+.card:not([data-motion-active]), .features_switchboard__F11Mv:not([data-motion-active]) [data-light][data-state] { animation-name: none; }
+@media (prefers-reduced-motion: reduce) {
+    .card, .features_switchboard__F11Mv [data-light][data-state] { animation-name: none; }
+}

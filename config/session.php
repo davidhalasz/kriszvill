@@ -18,7 +18,7 @@ return [
     |
     */
 
-    'driver' => env('SESSION_DRIVER', 'file'),
+    'driver' => env('SESSION_DRIVER', 'database'),
 
     /*
     |--------------------------------------------------------------------------
@@ -47,6 +47,9 @@ return [
     */
 
     'encrypt' => false,
+
+    // Preserve sessions created before Laravel 13, which used PHP serialization.
+    'serialization' => 'php',
 
     /*
     |--------------------------------------------------------------------------

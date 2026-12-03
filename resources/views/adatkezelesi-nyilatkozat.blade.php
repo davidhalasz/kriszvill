@@ -1,4 +1,5 @@
-<x-guest-layout>
+<x-layout lang="hu" title="Adatkezelési nyilatkozat | KriszVill">
+    <main class="bg-[#191918] px-4">
     <div class="container mx-auto text-gray-200 py-20">
         <h1 class="mb-2 text-xl font-bold">Adatkezelési nyilatkozat</h1>
         <h2 class="mt-4 mb-2 text-lg font-bold">1. Bevezető</h2>
@@ -30,9 +31,9 @@
             <li>Projektekkel kapcsolatos adatok, beleértve a dokumentumokat: Ajánlattétel és a projekt megvalósítása
                 céljából.</li>
         </ul>
-        <p>A Felhasználó a <a class="text-[#4DA7F7]" href="https://krisz-vill.hu">https://krisz-vill.hu</a> weboldalt
+        <p>A Felhasználó a <a class="text-[#4DA7F7] underline" href="https://krisz-vill.hu">https://krisz-vill.hu</a> weboldalt
             személyes adatai megadása nélkül is használhatja, ennek
-            megfelelően a honlap használatára az általános adatvédelmi rendelet hatálya nem terjed ki.</br>
+            megfelelően a honlap használatára az általános adatvédelmi rendelet hatálya nem terjed ki.<br>
 
             A honlap böngészése során keletkező adatokat az Adatkezelő semmilyen módon nem tárolja vagy kezeli a konkrét
             érintetthez köthető módon.
@@ -53,26 +54,26 @@
             elérhetőségeken.
         </p>
         <p class="mb-2">
-            I./ A tájékoztatáshoz való jog tartalma:</br>
+            I./ A tájékoztatáshoz való jog tartalma:<br>
             A Felhasználó igénye alapján az Adatkezelő a Felhasználó részére a személyes adatok kezelésére
             vonatkozó, a GDPR 13. és 14. cikkében felsorolt információkat, valamint a 15-22. és a 34.
             cikk szerinti tájékoztatásokat tömör, közérthető formában átadja.
         </p>
         <p class="mb-2">
-            II./ A helyesbítéshez való jog:</br>
+            II./ A helyesbítéshez való jog:<br>
             A Felhasználó kérheti az Adatkezelő által kezelt, rá vonatkozó pontatlan adatok helyesbítését.
         </p>
         <p class="mb-2">
-            III./ A törléshez való jog:</br>
+            III./ A törléshez való jog:<br>
             A Felhasználó bizonyos feltételek mellett kérheti az adatok törlését. Az Adatkezelő a legrövidebb időn
             belül, de legkésőbb 5 munkanapon belül törli az Felhasználóra vonatkozó adatokat.
         </p>
         <p class="mb-2">
-            IV./ Az adatkezelés korlátozásához való jog:</br>
+            IV./ Az adatkezelés korlátozásához való jog:<br>
             A Felhasználó kérheti az adatok korlátozását bizonyos esetekben.
         </p>
         <p class="mb-2">
-            V./ A visszavonáshoz való jog:</br>
+            V./ A visszavonáshoz való jog:<br>
             A Felhasználó jogosult az Adatkezelőnek adott hozzájárulását – írásban – bármikor visszavonni.
             Ilyen igény esetén az Adatkezelő haladéktalanul és véglegesen törli mindazon adatokat,
             amelyeket az érintettel kapcsolatosan kezelt, és amelyek további tárolását jogszabály nem
@@ -80,22 +81,22 @@
             visszavonásáig történt adatkezelés jogosságát a visszavonás nem érinti.
         </p>
         <p class="mb-2">
-            VI./ Az adathordozáshoz való jog:</br>
+            VI./ Az adathordozáshoz való jog:<br>
             A Felhasználó jogosult az Adatkezelő által a rá vonatkozó adatok, általánosan használt,
             számítógépes szoftverrel olvasható formátumban történő továbbítását kérni egy másik
             adatkezelő részére. A kérést Adatkezelő a lehető legrövidebb időn belül, de legkésőbb 30
             napon belül teljesíti.
         </p>
         <p class="mb-2">
-            VII./ Tiltakozáshoz való jog:</br>
+            VII./ Tiltakozáshoz való jog:<br>
             Az érintett jogosult arra, hogy a saját helyzetével kapcsolatos okokból, bármikor tiltakozzon
             személyes adatainak kezelése ellen, az Európai Parlament és a Tanács (EU) 2016/679.
             rendeletének 21. cikkében írt módon.
         </p>
         <p>
-            VIII./ Panaszkezelés “Felügyeleti Hatóság”:</br>
+            VIII./ Panaszkezelés “Felügyeleti Hatóság”:<br>
             Ha a Felhasználó úgy véli, hogy a GDPR értelmében tisztességtelenül vagy jogszerűtlenül jártunk el a
-            Felhasználóval szemben, az adatvédelmi Felügyeleti Hatóságnál panasszal élhet.</br></br>
+            Felhasználóval szemben, az adatvédelmi Felügyeleti Hatóságnál panasszal élhet.<br><br>
 
             Ha Ön életvitelszerűen Magyarországon vagy az EU-n kívüli országban tartózkodik, a magyar hatósághoz
             fordulhat panaszával:
@@ -119,4 +120,5 @@
         </p>
 
     </div>
-</x-guest-layout>
+    </main>
+</x-layout>
