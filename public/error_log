@@ -1,0 +1,6 @@
+[17-Sep-2023 08:50:31 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.2.34. in /home/kriszvio/kriszvill/vendor/composer/platform_check.php on line 24
+[08-Jan-2025 10:20:26 UTC] PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 6304432 bytes) in /home/kriszvio/kriszvill/vendor/symfony/mime/RawMessage.php on line 50
+[30-Mar-2025 13:16:50 UTC] PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 4204432 bytes) in /home/kriszvio/kriszvill/vendor/symfony/mime/RawMessage.php on line 50
+[30-Mar-2025 13:17:45 UTC] PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 4204432 bytes) in /home/kriszvio/kriszvill/vendor/symfony/mime/RawMessage.php on line 50
+[30-Mar-2025 13:18:05 UTC] PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 4204432 bytes) in /home/kriszvio/kriszvill/vendor/symfony/mime/RawMessage.php on line 50
+[01-Sep-2026 10:38:52 UTC] PHP Fatal error:  Allowed memory size of 33554432 bytes exhausted (tried to allocate 4210288 bytes) in /home/kriszvio/kriszvill/vendor/symfony/mime/RawMessage.php on line 50
